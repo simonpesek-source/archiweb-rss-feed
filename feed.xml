@@ -4,8 +4,24 @@
   <title>Archiweb - Projekty</title>
   <link>https://www.archiweb.cz/p</link>
   <description>Nejnovější architektonické projekty z Archiweb.cz</description>
-  <lastBuildDate>Sun, 29 Nov 2026 16:52:18 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 21:07:59 GMT</lastBuildDate>
   
+        <item>
+            <title><![CDATA[Rekonstrukce venkovské usedlosti u Třeboně]]></title>
+            <link>https://www.archiweb.cz/b/rekonstrukce-venkovske-usedlosti-u-trebone</link>
+            <guid>https://www.archiweb.cz/b/rekonstrukce-venkovske-usedlosti-u-trebone</guid>
+            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> LABOR13</p>]]></description>
+            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10043.jpg-285x240.jpg?20261130140622" type="image/jpeg" length="1024" />
+            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10043.jpg-285x240.jpg?20261130140622" medium="image" />
+        </item>
+        <item>
+            <title><![CDATA[Kalina Gallery]]></title>
+            <link>https://www.archiweb.cz/b/kalina-gallery</link>
+            <guid>https://www.archiweb.cz/b/kalina-gallery</guid>
+            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> EA architekti s.r.o.</p>]]></description>
+            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10042.jpg-285x240.jpg?20261130114406" type="image/jpeg" length="1024" />
+            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10042.jpg-285x240.jpg?20261130114406" medium="image" />
+        </item>
         <item>
             <title><![CDATA[Bydlení na blatech]]></title>
             <link>https://www.archiweb.cz/b/bydleni-na-bazinach</link>
@@ -109,22 +125,6 @@
             <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Delta Group SK</p>]]></description>
             <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10028.jpg-285x240.jpg?20261118170029" type="image/jpeg" length="1024" />
             <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10028.jpg-285x240.jpg?20261118170029" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Nová budova Magistrátu města Brna]]></title>
-            <link>https://www.archiweb.cz/b/nova-budova-magistratu-mesta-brna-neoceneny-projekt</link>
-            <guid>https://www.archiweb.cz/b/nova-budova-magistratu-mesta-brna-neoceneny-projekt</guid>
-            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> atelier gram</p>]]></description>
-            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10031.jpg-285x240.jpg?20261125215249" type="image/jpeg" length="1024" />
-            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10031.jpg-285x240.jpg?20261125215249" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Zahradní město Puchenau I a II]]></title>
-            <link>https://www.archiweb.cz/b/zahradni-mesto-puchenau-i-a-ii</link>
-            <guid>https://www.archiweb.cz/b/zahradni-mesto-puchenau-i-a-ii</guid>
-            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Roland Rainer</p>]]></description>
-            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10027.jpg-285x240.jpg?20261114120410" type="image/jpeg" length="1024" />
-            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10027.jpg-285x240.jpg?20261114120410" medium="image" />
         </item>
 </channel>
 </rss>
