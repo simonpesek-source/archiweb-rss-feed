@@ -4,8 +4,16 @@
   <title>Archiweb - Projekty</title>
   <link>https://www.archiweb.cz/p</link>
   <description>Nejnovější architektonické projekty z Archiweb.cz</description>
-  <lastBuildDate>Sun, 06 Dec 2026 16:57:11 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 21:40:38 GMT</lastBuildDate>
   
+        <item>
+            <title><![CDATA[Byt jako přístav]]></title>
+            <link>https://www.archiweb.cz/b/byt-jako-pristav</link>
+            <guid>https://www.archiweb.cz/b/byt-jako-pristav</guid>
+            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Mooza Architecture</p>]]></description>
+            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_9969.jpg-285x240.jpg?20261206121808" type="image/jpeg" length="1024" />
+            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_9969.jpg-285x240.jpg?20261206121808" medium="image" />
+        </item>
         <item>
             <title><![CDATA[Obnova schodiště v areálu Horečky ve Frenštátě pod Radhoštěm]]></title>
             <link>https://www.archiweb.cz/b/obnova-schodiste-v-arealu-horecky-ve-frenstate-pod-radhostem</link>
@@ -117,14 +125,6 @@
             <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Ateliers Jean Nouvel</p>]]></description>
             <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10040.jpg-285x240.jpg?20261126121730" type="image/jpeg" length="1024" />
             <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10040.jpg-285x240.jpg?20261126121730" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Rodinný dům Sedlčany]]></title>
-            <link>https://www.archiweb.cz/b/rodinny-dum-sedlcany</link>
-            <guid>https://www.archiweb.cz/b/rodinny-dum-sedlcany</guid>
-            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> OK PLAN ARCHITECTS</p>]]></description>
-            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10039.jpg-285x240.jpg?20261125134603" type="image/jpeg" length="1024" />
-            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10039.jpg-285x240.jpg?20261125134603" medium="image" />
         </item>
 </channel>
 </rss>
