@@ -4,7 +4,7 @@
   <title>Archiweb - Projekty</title>
   <link>https://www.archiweb.cz/p</link>
   <description>Nejnovější architektonické projekty z Archiweb.cz</description>
-  <lastBuildDate>Sun, 13 Dec 2026 23:40:06 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 04:52:40 GMT</lastBuildDate>
   
         <item>
             <title><![CDATA[Rodinný dům Černošice]]></title>
@@ -13,6 +13,14 @@
             <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> OK PLAN ARCHITECTS</p>]]></description>
             <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10038.jpg-285x240.jpg?20261213183623" type="image/jpeg" length="1024" />
             <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10038.jpg-285x240.jpg?20261213183623" medium="image" />
+        </item>
+        <item>
+            <title><![CDATA[Sutura]]></title>
+            <link>https://www.archiweb.cz/b/sutura-mestska-knihovna-ceska-lipa</link>
+            <guid>https://www.archiweb.cz/b/sutura-mestska-knihovna-ceska-lipa</guid>
+            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> TVARY</p>]]></description>
+            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10018.jpg-285x240.jpg?20261214203538" type="image/jpeg" length="1024" />
+            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10018.jpg-285x240.jpg?20261214203538" medium="image" />
         </item>
         <item>
             <title><![CDATA[Skautská klubovna ve Skutči]]></title>
@@ -91,8 +99,8 @@
             <link>https://www.archiweb.cz/b/sklepni-bar-sokolovska</link>
             <guid>https://www.archiweb.cz/b/sklepni-bar-sokolovska</guid>
             <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> BekArch</p>]]></description>
-            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10059.jpg-285x240.jpg?20261208083333" type="image/jpeg" length="1024" />
-            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10059.jpg-285x240.jpg?20261208083333" medium="image" />
+            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10059.jpg-285x240.jpg?20261214210621" type="image/jpeg" length="1024" />
+            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10059.jpg-285x240.jpg?20261214210621" medium="image" />
         </item>
         <item>
             <title><![CDATA[Byt jako přístav]]></title>
@@ -117,14 +125,6 @@
             <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Alena Všetečková</p>]]></description>
             <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_10053_2.jpg-285x240.jpg?20261205222404" type="image/jpeg" length="1024" />
             <media:content url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_10053_2.jpg-285x240.jpg?20261205222404" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Od Skaly ke Kamence: 101 let Kamenné kolonie]]></title>
-            <link>https://www.archiweb.cz/b/od-skaly-ke-kamence-101-let-kamenne-kolonie</link>
-            <guid>https://www.archiweb.cz/b/od-skaly-ke-kamence-101-let-kamenne-kolonie</guid>
-            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Jakub Igaz, Roman Warta</p>]]></description>
-            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_10050_1.jpg-285x240.jpg?20261204093255" type="image/jpeg" length="1024" />
-            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_10050_1.jpg-285x240.jpg?20261204093255" medium="image" />
         </item>
 </channel>
 </rss>
