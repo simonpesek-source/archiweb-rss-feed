@@ -4,8 +4,24 @@
   <title>Archiweb - Projekty</title>
   <link>https://www.archiweb.cz/p</link>
   <description>Nejnovější architektonické projekty z Archiweb.cz</description>
-  <lastBuildDate>Thu, 17 Dec 2026 14:59:23 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 14:51:15 GMT</lastBuildDate>
   
+        <item>
+            <title><![CDATA[Atelier Apartment]]></title>
+            <link>https://www.archiweb.cz/b/atelier-apartment</link>
+            <guid>https://www.archiweb.cz/b/atelier-apartment</guid>
+            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Studio Denisa Strmiskova</p>]]></description>
+            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_10071_1.jpg-285x240.jpg?20261218111845" type="image/jpeg" length="1024" />
+            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_10071_1.jpg-285x240.jpg?20261218111845" medium="image" />
+        </item>
+        <item>
+            <title><![CDATA[Miss Sargfabrik]]></title>
+            <link>https://www.archiweb.cz/b/miss-sargfabrik</link>
+            <guid>https://www.archiweb.cz/b/miss-sargfabrik</guid>
+            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> BKK-3</p>]]></description>
+            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10070.jpg-285x240.jpg?20261218103025" type="image/jpeg" length="1024" />
+            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10070.jpg-285x240.jpg?20261218103025" medium="image" />
+        </item>
         <item>
             <title><![CDATA[Café Leo]]></title>
             <link>https://www.archiweb.cz/b/cafe-leo</link>
@@ -109,22 +125,6 @@
             <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Tiago Sousa</p>]]></description>
             <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10060.jpg-285x240.jpg?20261208182120" type="image/jpeg" length="1024" />
             <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10060.jpg-285x240.jpg?20261208182120" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Sklepní bar Sokolovská]]></title>
-            <link>https://www.archiweb.cz/b/sklepni-bar-sokolovska</link>
-            <guid>https://www.archiweb.cz/b/sklepni-bar-sokolovska</guid>
-            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> BekArch</p>]]></description>
-            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10059.jpg-285x240.jpg?20261214210621" type="image/jpeg" length="1024" />
-            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10059.jpg-285x240.jpg?20261214210621" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Byt jako přístav]]></title>
-            <link>https://www.archiweb.cz/b/byt-jako-pristav</link>
-            <guid>https://www.archiweb.cz/b/byt-jako-pristav</guid>
-            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Mooza Architecture</p>]]></description>
-            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_9969.jpg-285x240.jpg?20261206121808" type="image/jpeg" length="1024" />
-            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_9969.jpg-285x240.jpg?20261206121808" medium="image" />
         </item>
 </channel>
 </rss>
