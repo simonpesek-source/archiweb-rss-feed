@@ -4,15 +4,15 @@
   <title>Archiweb - Projekty</title>
   <link>https://www.archiweb.cz/p</link>
   <description>Nejnovější architektonické projekty z Archiweb.cz</description>
-  <lastBuildDate>Wed, 23 Dec 2026 15:40:20 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 15:35:57 GMT</lastBuildDate>
   
         <item>
             <title><![CDATA[Nova Drama]]></title>
             <link>https://www.archiweb.cz/b/nova-drama</link>
             <guid>https://www.archiweb.cz/b/nova-drama</guid>
             <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Vidic Grohar Arhitekti</p>]]></description>
-            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10088.jpg-285x240.jpg?20261222161653" type="image/jpeg" length="1024" />
-            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10088.jpg-285x240.jpg?20261222161653" medium="image" />
+            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_10088_10.jpg-285x240.jpg?20261223170818" type="image/jpeg" length="1024" />
+            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_10088_10.jpg-285x240.jpg?20261223170818" medium="image" />
         </item>
         <item>
             <title><![CDATA[Sociálně terapeutické dílny Harcov]]></title>
@@ -37,6 +37,14 @@
             <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Alexandr Kotačka, Eva Pyková</p>]]></description>
             <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_9988_5.jpg-285x240.jpg?20261222100114" type="image/jpeg" length="1024" />
             <media:content url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_9988_5.jpg-285x240.jpg?20261222100114" medium="image" />
+        </item>
+        <item>
+            <title><![CDATA[Vlastní vila Jana Kotěry]]></title>
+            <link>https://www.archiweb.cz/b/vlastni-vila-jana-kotery</link>
+            <guid>https://www.archiweb.cz/b/vlastni-vila-jana-kotery</guid>
+            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Jan Kotěra</p>]]></description>
+            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_10086_6.jpg-285x240.jpg?20261223234919" type="image/jpeg" length="1024" />
+            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_10086_6.jpg-285x240.jpg?20261223234919" medium="image" />
         </item>
         <item>
             <title><![CDATA[Atelier Apartment]]></title>
@@ -117,14 +125,6 @@
             <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> TOULEC ARCHITEKTI</p>]]></description>
             <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_10052_7.jpg-285x240.jpg?20261210113700" type="image/jpeg" length="1024" />
             <media:content url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_10052_7.jpg-285x240.jpg?20261210113700" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Škola BASIS Prague]]></title>
-            <link>https://www.archiweb.cz/b/skola-basis-prague-prestavba-a-pristavba-pamatkove-chranene-vily</link>
-            <guid>https://www.archiweb.cz/b/skola-basis-prague-prestavba-a-pristavba-pamatkove-chranene-vily</guid>
-            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Ondřej Tuček, Jakub Hála</p>]]></description>
-            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10063.jpg-285x240.jpg?20261210113440" type="image/jpeg" length="1024" />
-            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10063.jpg-285x240.jpg?20261210113440" medium="image" />
         </item>
 </channel>
 </rss>
