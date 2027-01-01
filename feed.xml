@@ -4,8 +4,16 @@
   <title>Archiweb - Projekty</title>
   <link>https://www.archiweb.cz/p</link>
   <description>Nejnovější architektonické projekty z Archiweb.cz</description>
-  <lastBuildDate>Thu, 31 Dec 2026 16:13:31 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 16:31:17 GMT</lastBuildDate>
   
+        <item>
+            <title><![CDATA[Lví most v parku Tiergarten]]></title>
+            <link>https://www.archiweb.cz/b/lvi-most-v-parku-tiergarten</link>
+            <guid>https://www.archiweb.cz/b/lvi-most-v-parku-tiergarten</guid>
+            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Ludwig Hesse, Christian Friedrich Tieck</p>]]></description>
+            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10109.jpg-285x240.jpg?20270101120133" type="image/jpeg" length="1024" />
+            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/mainlogo_10109.jpg-285x240.jpg?20270101120133" medium="image" />
+        </item>
         <item>
             <title><![CDATA[Mateřská škola v Černé u Bohdanče]]></title>
             <link>https://www.archiweb.cz/b/materska-skola-v-cerne-u-bohdance</link>
@@ -117,14 +125,6 @@
             <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Alexandr Kotačka, Eva Pyková</p>]]></description>
             <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_9988_5.jpg-285x240.jpg?20261222100114" type="image/jpeg" length="1024" />
             <media:content url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_9988_5.jpg-285x240.jpg?20261222100114" medium="image" />
-        </item>
-        <item>
-            <title><![CDATA[Vlastní vila Jana Kotěry]]></title>
-            <link>https://www.archiweb.cz/b/vlastni-vila-jana-kotery</link>
-            <guid>https://www.archiweb.cz/b/vlastni-vila-jana-kotery</guid>
-            <description><![CDATA[<p><strong>Architekti / Ateliér:</strong> Jan Kotěra</p>]]></description>
-            <enclosure url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_10086_6.jpg-285x240.jpg?20261223234919" type="image/jpeg" length="1024" />
-            <media:content url="https://cdn.archmedia.eu/cache/images/buildings/gallery/picture_10086_6.jpg-285x240.jpg?20261223234919" medium="image" />
         </item>
 </channel>
 </rss>
